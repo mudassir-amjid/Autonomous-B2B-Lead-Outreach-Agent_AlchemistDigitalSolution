@@ -1,0 +1,4 @@
+create extension if not exists pgcrypto;
+create table leads(id uuid primary key default gen_random_uuid(),company_url text not null,company_name text,dossier_json jsonb,icp_json jsonb,fit_score int check(fit_score between 1 and 100),status text default 'pending_approval',created_at timestamptz default now());
+create table agent_runs(id uuid primary key default gen_random_uuid(),lead_id uuid references leads(id) on delete cascade,step text,tool_name text,input_json jsonb,output_json jsonb,latency_ms int,status text,created_at timestamptz default now());
+create table outreach_drafts(id uuid primary key default gen_random_uuid(),lead_id uuid references leads(id) on delete cascade,drafts_json jsonb,status text default 'pending_approval',reviewer_notes text,updated_at timestamptz default now());

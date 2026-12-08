@@ -1,0 +1,6 @@
+{
+  "status": "pending_approval",
+  "dossier": {"company_name":"Illustrative Example Co","website":"https://example.com","summary":"Illustrative sample only","offerings":["Online retail"],"value_propositions":[],"contact_links":[],"social_links":[],"pages_crawled":["https://example.com/"],"technology":{"technologies":["WordPress"],"analytics":[],"chat_tools":[],"cms_or_platform":["WordPress"],"observable_opportunities":["Verify analytics manually"]},"recent_news":[],"evidence_notes":["Illustrative only"],"limitations":["Replace with real research output"]},
+  "icp": {"industry_fit":30,"tech_gap_opportunity":20,"growth_signals":10,"total":60,"rationale":["Illustrative score"],"top_pain_points":["Example opportunity"],"recommended_pitch_angle":"Offer a focused audit."},
+  "outreach": {"cold_email_subject":"A quick idea","cold_email_body":"Hello, I noticed your public website and had one idea worth testing. We help teams improve digital workflows. Would a short review be useful?","follow_up_subject":"One follow-up observation","follow_up_body":"Following up with one practical observation from the public pages.","linkedin_connection_note":"Hello, I came across your company and would be glad to connect.","linkedin_dm":"Thanks for connecting. Happy to share one useful website observation if helpful."}
+}
